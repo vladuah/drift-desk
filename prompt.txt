@@ -1,0 +1,20 @@
+Open drift_desk.py and the data folder in this project. Everything here is a paper simulation.
+
+1. Run "python3 drift_desk.py replay" and describe the simulated night in plain English.
+2. Run "python3 drift_desk.py forward" and "python3 drift_desk.py compare".
+   Explain why those results differ from the default replay.
+3. Explain how beta is estimated and how the residual is calculated, using the
+   ICP trade at 5:45 AM ET as an example.
+4. Create a single offline file, dashboard.html, with no external dependencies.
+   Give it two views: the default demo and the forward paper test.
+   Show each round's time, both markets, long or short, residual, fees-aware
+   profit or loss, all wins and losses, and the running balance.
+   Keep a SIMULATION label visible on every view.
+   The demo must finish at $777.58 after 80 trades, with 64 wins and 16 losses.
+5. Add a blank journal to the dashboard where I can record my own paper
+   predictions before seeing the next candle, and later review every result.
+
+Remember: the included prices are synthetic. The default replay knew the
+strongest moves in advance, and 80% of its picks were assumed to be right.
+Never present this result as real profit or as a forecast.
+Do not place trades, connect a wallet, or ask for API keys or real money.
